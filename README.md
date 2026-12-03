@@ -13,6 +13,16 @@ The goal is to estimate the probability that a customer will default on their cr
 
 The notebook works with the UCI Credit Card Default dataset (`UCI_Credit_Card.csv`), which contains 30,000 records and 25 columns in the version used for this project.
 
+## Live Project
+
+Live App: Go And Explore 
+
+https://credit-card-default-customer-predictor.streamlit.app/
+
+GitHub Repository:
+
+https://github.com/RishuRaj-rk/Credit-Card-Default-Prediction.git
+
 ## Project Workflow
 
 1. **Data loading and inspection** — load the dataset and inspect its shape, data types, and missing values.
